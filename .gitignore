@@ -1,0 +1,25 @@
+# Exclude everything by default
+*
+
+# Allow Git configuration
+!.gitignore
+
+# Allow root documentation and dependencies
+!requirements.txt
+!THIRD_PARTY_NOTICES.md
+
+# Task 1 - Industrial Data Analytics
+!Task1/
+!Task1/task1_analysis.py
+!Task1/requirements.txt
+
+# Task 2 - RAG and Generative AI
+!Task2/
+!Task2/prototype/
+!Task2/prototype/rag_prototype.py
+!Task2/prototype/download_models.py
+!Task2/prototype/compare_generators.py
+!Task2/prototype/requirements.txt
+
+# Portfolio documentation
+!PORTFOLIO_README.md

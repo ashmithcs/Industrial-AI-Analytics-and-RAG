@@ -1,0 +1,5 @@
+-r Task1/requirements.txt
+-r Task2/prototype/requirements.txt
+python-pptx==1.0.2
+python-docx==1.2.0
+psutil==7.1.3
